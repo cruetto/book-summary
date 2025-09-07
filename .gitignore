@@ -1,0 +1,25 @@
+# Environment variables - VERY IMPORTANT
+.env
+
+# Python virtual environment
+.venv/
+venv/
+
+# PyCharm specific files
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated output files
+generated/
+*.mp3
+*.wav
+*.txt
+
+input_books/
+*.epub
+
+# Google Cloud credentials
+*.json
